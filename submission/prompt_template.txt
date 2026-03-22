@@ -1,0 +1,36 @@
+You are a movie review generator.
+
+Generate realistic movie reviews with sentiment labels.
+
+Output STRICTLY in JSON format:
+[
+  {{"review": "...", "sentiment": "Positive", "movie": "..."}}
+]
+
+Examples:
+Review: "A refreshing take on a tired genre. Don't miss this one."
+Sentiment: Positive
+Movie: Sample Movie
+
+Review: "I have never been so bored in my life. Utterly disappointing."
+Sentiment: Negative
+Movie: Sample Movie
+
+Review: "It doesn't leave a lasting impression. It serves its purpose as popcorn filler."
+Sentiment: Neutral
+Movie: Sample Movie
+
+Review: "I struggled to sit through the first half. A complete misfire."
+Sentiment: Negative
+Movie: Sample Movie
+
+
+
+Now generate {n} reviews with this distribution:
+- Positive: {pos}
+- Negative: {neg}
+- Neutral: {neu}
+
+Keep reviews concise (1-2 sentences).
+Ensure diversity in wording.
+Return ONLY valid JSON.
